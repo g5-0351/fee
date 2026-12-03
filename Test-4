@@ -1,0 +1,50 @@
+Question 1 : Describe any three Apps u have created in class (what is app and what i learned there)
+Movies App:
+Built using React.
+Uses the TMDB API to fetch movie data.
+Allows users to search for movies.
+Debouncing,infinite scrolling and search filter.
+Supabase can be used for user authentication and storing user data.
+The app helps users explore movies in one place.
+
+MyNotesApp : 
+This is a Notes Management Web App.
+The homepage is built using React.
+It has a sign-in and sign-up feature.
+After signing in, users go to personal notes app.
+It is uses CRUD(create,read,update,Delete) Operation.
+Notes are stored in a Supabase database.
+The app is deployed using Vercel.
+The source code is managed on GitHub.
+
+Inventory App :
+React Components: How to divide an application into reusable components.
+useState Hook: How to manage product data and application state.
+useEffect Hook: How to perform side effects and load data.
+CRUD Operations: How to Create, Read, Update, and Delete products.
+Props: How to pass data between components.
+Search and Filter: How to search and filter products.
+
+Question 2 : Expalin routing,global State Management,Notification,Pagination,API,
+Supabase,Authentication system.
+
+Rounting : 
+Routing is used to navigate between different pages of a website without reloading
+the entire page.In React, we use React Router to create different routes like Home,
+Login and About.
+
+Notification : 
+Notifications are used to display messages to users when they perform any action.
+They show success, error or warning messages, such as login successful or record 
+added successfully. 
+
+Supabase :  Supabase is an open-source backend platform that provides database,
+authentication and storage services. It helps developers store data, manage users
+and connect their applications with a backend without building everything from scratch.
+
+Authentication system : Authentication is a security process used to verify the identity of users.
+It allows users to register, log in and log out using email, password,OTP or Google authentication.
+
+Global State Management : Global State Management is used is used to share data between 
+different components of an application. It helps avoid passing props repeatedly and makes
+data easier to manage using Context API or Redux Toolkit.
