@@ -1,0 +1,50 @@
+Question 1 : which files are there in notes app
+Answer 1:  App.jsx
+           Home.jsx
+           main.jsx
+           Notes.jsx
+           Protected.jsx
+           session.jsx
+           SignIn.jsx
+           SignUp.jsx
+           supabaseClient.js
+           useAuthStore.js
+           useNotesStore.js
+    
+Question 2 : What is the need of those files
+Answer 2 :  main.jsx = Start the react application and makes routing.
+            App.jsx =  Display the dashboard and Notes App.
+            Home.jsx = Display  the home Page with SignIn and SignUp buttons.
+            Notes.jsx = Allow user to add,edit,delete and view notes.
+            Protected.jsx = Protect the dashboard an unautharized user.
+            session.jsx = check and restore the user loggin session.
+            SignIn.jsx = To signIn the app where authentication is also performed.
+            SignUp.jsx = Allow new user to create the account.
+            supabaseClient.js = to connect superbase to app.
+            useAuthStore.js = Manage user authenticated and login form.
+            useNotesStore.js = Manages Student Record.
+    
+
+Question 3: Describe what is written there in each file.
+Answer 3: main.jsx: Contains React DOM rendering and router setup.
+          App.jsx: Contains the main application layout and dashboard.
+          Home.jsx: Contains the home page design and navigation buttons.
+          Notes.jsx:  Contains functions and UI for adding, editing, deleting and displaying notes.
+          Protected.jsx: Checks whether the user is logged in before allowing access.
+          session.jsx: Checks the existing session and restores login status.
+          SignIn.jsx: Contains the login form and authentication function.
+          SignUp.jsx: Contains the registration form and account creation function.
+          supabaseClient.js: Contains Supabase project URL and API key configuration.
+          useAuthStore.js: Contains authentication states and login/logout functions.
+          useNotesStore.js: Contains notes state and CRUD operations
+          
+Question 4: Describe flow of the system.
+Answer 4: 
+1. User opens the application and sees the Home page.
+2. User selects Sign Up or Sign In.
+3. Supabase authenticates the user.
+4. The session is checked and restored.
+5. Protected.jsx allows authenticated users to access the dashboard.
+6. App.jsx displays the Notes App.
+7. User can add, view, edit and delete notes.
+8. useNotesStore.js manages notes, and Supabase stores the data.
