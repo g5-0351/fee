@@ -5,6 +5,8 @@ Answer 1:  App.jsx
            Notes.jsx
            SignIn.jsx
            SignUp.jsx
+           Protected.jsx
+           session.jsx
            supabaseClient.js
            useAuthStore.js
            useNotesStore.js
@@ -16,6 +18,8 @@ Answer 2 :  main.jsx = Start the react application and makes routing.
             Notes.jsx = Allow user to add,edit,delete and view notes.
             SignIn.jsx = To signIn the app where authentication is also performed.
             SignUp.jsx = Allow new user to create the account.
+            Protected.jsx = Protect the dashboard an unautharized user.
+            session.jsx = check and restore the user loggin session.
             supabaseClient.js = to connect superbase to app.
             useAuthStore.js = Manage user authenticated and login form.
             useNotesStore.js = Manages Student Record.
@@ -26,6 +30,8 @@ Answer 3: main.jsx: Contains React DOM rendering and router setup.
           App.jsx: Contains the main application layout and dashboard.
           Home.jsx: Contains the home page design and navigation buttons.
           Notes.jsx:  Contains functions and UI for adding, editing, deleting and displaying notes.
+          Protected.jsx: Checks whether the user is logged in before allowing access.
+          session.jsx: Checks the existing session and restores login status.
           SignIn.jsx: Contains the login form and authentication function.
           SignUp.jsx: Contains the registration form and account creation function.
           supabaseClient.js: Contains Supabase project URL and API key configuration.
